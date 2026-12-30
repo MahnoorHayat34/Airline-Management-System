@@ -1,0 +1,12 @@
+classes/
+build/
+dist/
+nbproject/private/
+*.dat
+*.tmp
+runtime/
+.env*
+captures/
+walkthrough-raw.mp4
+*.log
+*.class
