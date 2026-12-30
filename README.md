@@ -2,7 +2,7 @@
 
 A Java Swing desktop project for following a reservation from the customer record to the seat map and payment history. I built the original forms in NetBeans for a semester project and later revisited the workflow, navigation and storage.
 
-[Watch the full walkthrough (MP4)](media/Airline-Management-System.mp4) · [View the reservation screen](media/seats.png)
+[Download the complete project (ZIP)](Airline-Management-System.zip) | [Watch the full walkthrough (MP4)](media/Airline-Management-System.mp4) · [View the reservation screen](media/seats.png)
 
 ![Select a passenger, flight and seat](media/seats.png)
 
